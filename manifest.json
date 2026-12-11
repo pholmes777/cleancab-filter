@@ -2,10 +2,10 @@
   "name": "CleanCab Filter Monitor",
   "short_name": "CleanCab Filter",
   "description": "Monitor and Configure your CleanCab Filter Monitor",
-  "id": "/cleancab-filter",
-  "start_url": "/index.html",
+  "id": "./",
+  "start_url": "./index.html",
   "display": "standalone",
-  "scope": "/",
+  "scope": "./",
   "background_color": "#000000",
   "theme_color": "#0f4a73",
   "icons": [
